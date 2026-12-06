@@ -2,18 +2,21 @@
 
 <p align="right"><sub>拾晴日记 · 心情卡片</sub></p>
 
-### 做 **AI Agent 工具链**，也做能真正用起来的小产品。
+### 做 **AI Agent 工具链**，也做能真正用起来的产品。
 
 独立开发者 · 让 agent 干活，把重复交给自动化。
 
-<sub>Independent developer building AI-agent tooling and shipping small products.</sub>
+<sub>Independent developer building AI-agent tooling and shipping products.</sub>
 
-`Python` `TypeScript` `Dart / Flutter` `Vue / uni-app` `Node.js`
+`Go` `Python` `TypeScript` `Dart / Flutter` `Vue / uni-app` `Node.js`
 
 ## 精选项目
 
 **[拾晴日记](https://github.com/Piloting06/shi_qing_ri_ji)** — 「天气 × 心情」手账日记 App · `Flutter` `Node.js` `SQLite`<br>
 写下的每条心情自动绑定当时的天气。界面是一套「笺谱」：宣纸、木版套色、节气题跋，24 套随天况与时辰变化的水墨天色，全部自绘。
+
+**Hub · 账号租赁平台**（商业项目，私有仓库）— 基于开源 API 中转项目 [Sub2API](https://github.com/Wei-Shaw/sub2api) 二次开发 · `Go` `Vue` `PostgreSQL`<br>
+货架、席位、租约、评价、工单的完整纵切。下单占座用行锁防超卖，租约到期由后台对账自动撤权并释放席位，买家经原生分组授权获得独享访问；数据层集成测试、服务层单测。
 
 **[Agent Orchestrator](https://github.com/Piloting06/agent-orchestrator)** — 面向 Codex 的项目级多 Agent 工作流 Skill · `Python`<br>
 按风险和复杂度选择最轻量的协作方式；角色、线程、审批、交接与关闭全程可审计。只依赖标准库的 Python CLI，测试、CI、带校验和的 Release 齐全。
