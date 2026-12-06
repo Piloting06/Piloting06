@@ -1,41 +1,32 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1F6FEB&height=170&section=header&text=hyf&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=AI%20Agent%20%E5%B7%A5%E5%85%B7%E9%93%BE%20%C2%B7%20%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85&descSize=18" />
+<a href="https://github.com/Piloting06/shi_qing_ri_ji"><img src="assets/cards-strip.jpg" width="100%" alt="拾晴日记 · 心情卡片" /></a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=%E7%94%A8%E4%BB%A3%E7%A0%81%E9%80%A0%E5%B7%A5%E5%85%B7%E7%9A%84%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85;AI+Agent+%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E5%B7%A5%E5%85%B7%E9%93%BE;%E4%BB%8E%E6%A1%86%E6%9E%B6%E7%BC%96%E6%8E%92%E5%88%B0+App+%E8%90%BD%E5%9C%B0)](https://github.com/Piloting06)
+<p align="right"><sub>拾晴日记 · 心情卡片</sub></p>
 
-## 🧭 关于我
+### 做 **AI Agent 工具链**，也做能真正用起来的小产品。
 
-独立开发者，专注 **AI Agent 工具链** 与效率工具。
+独立开发者 · 让 agent 干活，把重复交给自动化。
 
-- 🔭 **正在做**：多 Agent 项目编排框架 · AI 数字人视频教练 · 「天气 × 心情」日记 App
-- 🛠 **常用**：Python · TypeScript · Go · Vue · Flutter
-- ⚡ **信条**：让 agent 干活，把重复交给自动化
+<sub>Independent developer building AI-agent tooling and shipping small products.</sub>
 
-## 🛠 技术栈
+`Python` `TypeScript` `Dart / Flutter` `Vue / uni-app` `Node.js`
 
-<a href="https://github.com/Piloting06">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,go,vue,flutter,nodejs,html,css&theme=dark" alt="tech stack" />
-</a>
+## 精选项目
 
-## 📊 GitHub 数据
+**[拾晴日记](https://github.com/Piloting06/shi_qing_ri_ji)** — 「天气 × 心情」手账日记 App · `Flutter` `Node.js` `SQLite`<br>
+写下的每条心情自动绑定当时的天气。界面是一套「笺谱」：宣纸、木版套色、节气题跋，24 套随天况与时辰变化的水墨天色，全部自绘。
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Piloting06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Piloting06&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
+**[Agent Orchestrator](https://github.com/Piloting06/agent-orchestrator)** — 面向 Codex 的项目级多 Agent 工作流 Skill · `Python`<br>
+按风险和复杂度选择最轻量的协作方式；角色、线程、审批、交接与关闭全程可审计。只依赖标准库的 Python CLI，测试、CI、带校验和的 Release 齐全。
 
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=Piloting06&locale=zh_Hans&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+**[Dafeiyu QQ](https://github.com/Piloting06/dafeiyu-qq)** — QQ 官方群机器人适配器 · `TypeScript` `Node.js`<br>
+中文自然指令、有界队列与休息时段；聊天与业务动作隔离，聊天没有账户操作能力。严格 TypeScript，合成事件测试与 CI。
 
-## 🐍 贡献贪吃蛇
+**[Codex × Claude Adversarial Review](https://github.com/Piloting06/codex-claude-review)** — 双模型对抗审查 Skill · `Python`<br>
+Codex 主驾，Claude Code 只读挑刺，Codex 再逐条核验裁决。Claude 只能看到脱敏快照，`--scope` 在文件层面硬限制范围，预算有硬上限。
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Piloting06/Piloting06/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Piloting06/Piloting06/output/github-contribution-grid-snake.svg" />
-</picture>
+**[Digital Human Video Coach](https://github.com/Piloting06/digital-human-video-coach)** — 零基础数字人视频陪跑 Skill<br>
+从本机环境体检开始，识别已有工具、素材与配置，按阶段陪跑到成片；每一步记录完成证据，可断点续跑。
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Piloting06&color=1F6FEB&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
-</p>
+更多在做的东西：[mine.hyfnoir.click](https://mine.hyfnoir.click)
