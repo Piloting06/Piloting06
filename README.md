@@ -15,6 +15,9 @@
 **[拾晴日记](https://github.com/Piloting06/shi_qing_ri_ji)** — 「天气 × 心情」手账日记 App · `Flutter` `Node.js` `SQLite`<br>
 写下的每条心情自动绑定当时的天气。界面是一套「笺谱」：宣纸、木版套色、节气题跋，24 套随天况与时辰变化的水墨天色，全部自绘。
 
+**[ChatViz](https://github.com/Piloting06/chatviz)** — 本地离线聊天纪念日可视化报告引擎 · `Python` `matplotlib` `tkinter`<br>
+把双人聊天记录变成带叙事与「反差感」的可视化报告：适配情侣、朋友、家人、同事等关系，自动匹配 4 套编辑部配色，一键输出高清长图、自动打码的朋友圈六图与单文件离线交互 HTML。AST 静态扫描守死全包零联网，内置原生桌面工作台。
+
 **Hub · 账号租赁平台**（商业项目，私有仓库）— 基于开源 API 中转项目 [Sub2API](https://github.com/Wei-Shaw/sub2api) 二次开发 · `Go` `Vue` `PostgreSQL`<br>
 货架、席位、租约、评价、工单的完整纵切。下单占座用行锁防超卖，租约到期由后台对账自动撤权并释放席位，买家经原生分组授权获得独享访问；数据层集成测试、服务层单测。
 
