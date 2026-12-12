@@ -10,7 +10,7 @@
 
 `Dart / Flutter` `TypeScript` `Next.js` `React` `Python` `Go` `Node.js` `PostgreSQL`
 
-[个人院落 · mine.hyfnoir.click](https://mine.hyfnoir.click) · [星谕塔罗 · stella.hyfnoir.click](https://stella.hyfnoir.click) · [商家制图 · image.stellaisle.com](https://image.stellaisle.com) · [hi@hyfnoir.click](mailto:hi@hyfnoir.click)
+[个人院落 · mine.hyfnoir.click](https://mine.hyfnoir.click) · [星谕塔罗 · stella.hyfnoir.click](https://stella.hyfnoir.click) · [hi@hyfnoir.click](mailto:hi@hyfnoir.click)
 
 ## 精选项目
 
@@ -26,9 +26,6 @@
 **[LLM RedTeam Bench](https://github.com/Piloting06/llm-redteam-bench)** — OWASP LLM Top 10 离线红队对抗与多维基准评测框架 · `Python`<br>
 零第三方依赖的红队安全评测引擎：24 种独立对抗载荷 × 5 类模型画像 × 4 档护栏强度，离线计算 Logistic 注入风险、Shannon 信息熵、Elo 置信半宽与质量-安全-延迟三维帕累托前沿，附 30 条脱敏样例与六维质量校验。
 
-**Hub · 账号租赁平台**（商业项目，私有仓库）— 基于开源 API 中转项目 [Sub2API](https://github.com/Wei-Shaw/sub2api) 二次开发 · `Go` `Vue` `PostgreSQL`<br>
-货架、席位、租约、评价、工单的完整纵切。下单占座用行锁防超卖，租约到期由后台对账自动撤权并释放席位，买家经原生分组授权获得独享访问；数据层集成测试、服务层单测。
-
 **[Agent Orchestrator](https://github.com/Piloting06/agent-orchestrator)** — 面向 Codex 的项目级多 Agent 工作流 Skill · `Python`<br>
 按风险和复杂度选择最轻量的协作方式；角色、线程、审批、交接与关闭全程可审计。只依赖标准库的 Python CLI，测试、CI、带校验和的 Release 齐全。
 
@@ -43,4 +40,4 @@ Codex 主驾，Claude Code 只读挑刺，Codex 再逐条核验裁决。Claude �
 
 ---
 
-更多作品与山海旅记：[mine.hyfnoir.click](https://mine.hyfnoir.click)
+更多作品与旅记：[mine.hyfnoir.click](https://mine.hyfnoir.click)
