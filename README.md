@@ -2,17 +2,19 @@
 
 <p align="right"><sub>拾晴日记 · 心情卡片</sub></p>
 
-### 做 **AI Agent 工具链**，也做能真正用起来的产品。
+### 独立产品开发者 · 从 0 到 1 做 App、网站与 AI Agent 工具链。
 
-独立开发者 · 让 agent 干活，把重复交给自动化。
+把东西做出来，比说重要。让 agent 干活，把重复交给自动化。
 
-<sub>Independent developer building AI-agent tooling and shipping products.</sub>
+<sub>Independent product developer — shipping Flutter / Next.js products and practical AI-agent tooling from 0 to 1.</sub>
 
-`Go` `Python` `TypeScript` `Dart / Flutter` `Vue / uni-app` `Node.js`
+`Dart / Flutter` `TypeScript` `Next.js` `React` `Python` `Go` `Node.js` `PostgreSQL`
+
+[个人院落 · mine.hyfnoir.click](https://mine.hyfnoir.click) · [星谕塔罗 · stella.hyfnoir.click](https://stella.hyfnoir.click) · [商家制图 · image.stellaisle.com](https://image.stellaisle.com) · [hi@hyfnoir.click](mailto:hi@hyfnoir.click)
 
 ## 精选项目
 
-**[拾晴日记](https://github.com/Piloting06/shi_qing_ri_ji)** — 「天气 × 心情」手账日记 App · `Flutter` `Node.js` `SQLite`<br>
+**[拾晴日记](https://github.com/Piloting06/shi_qing_ri_ji)** — 「天气 × 心情」手账日记 App · `Flutter` `Node.js` `SQLite` · [产品介绍](https://mine.hyfnoir.click/zh/works/shiqing)<br>
 写下的每条心情自动绑定当时的天气。界面是一套「笺谱」：宣纸、木版套色、节气题跋，24 套随天况与时辰变化的水墨天色，全部自绘。
 
 **[ChatViz](https://github.com/Piloting06/chatviz)** — 本地离线聊天纪念日可视化报告引擎 · `Python` `matplotlib` `tkinter`<br>
@@ -30,9 +32,9 @@
 **[Codex × Claude Adversarial Review](https://github.com/Piloting06/codex-claude-review)** — 双模型对抗审查 Skill · `Python`<br>
 Codex 主驾，Claude Code 只读挑刺，Codex 再逐条核验裁决。Claude 只能看到脱敏快照，`--scope` 在文件层面硬限制范围，预算有硬上限。
 
-**[Digital Human Video Coach](https://github.com/Piloting06/digital-human-video-coach)** — 零基础数字人视频陪跑 Skill<br>
+**[Digital Human Video Coach](https://github.com/Piloting06/digital-human-video-coach)** — 零基础数字人视频陪跑 Skill · `Python`<br>
 从本机环境体检开始，识别已有工具、素材与配置，按阶段陪跑到成片；每一步记录完成证据，可断点续跑。
 
 ---
 
-更多在做的东西：[mine.hyfnoir.click](https://mine.hyfnoir.click)
+更多作品与山海旅记：[mine.hyfnoir.click](https://mine.hyfnoir.click)
