@@ -17,7 +17,7 @@ Designing local-first AI infrastructure, deterministic evaluation harnesses, and
 A zero-dependency personal AI control plane that decouples canonical rules, memory routing, tiered skills, and immutable architectural decisions from individual AI clients. Compiles one Git-backed source into Antigravity, Claude Code, Codex, Cursor, ZCode, and self-contained web bundles—enforcing three-zone read-only write isolation, `O(1)` deterministic context assembly, and Mark-Quarantine-Sweep garbage collection.
 
 <a href="https://github.com/Piloting06/sovereign-ai-kernel">
-  <img src="https://raw.githubusercontent.com/Piloting06/sovereign-ai-kernel/main/assets/architecture.svg" width="100%" alt="Sovereign AI Kernel Five-Layer Architecture" />
+  <img src="https://raw.githubusercontent.com/Piloting06/sovereign-ai-kernel/main/assets/architecture.svg?v=2" width="100%" alt="Sovereign AI Kernel Five-Layer Architecture" />
 </a>
 
 ---
