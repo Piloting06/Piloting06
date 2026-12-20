@@ -1,56 +1,57 @@
-### Systems & Product Engineer
+### 系统与产品独立开发者 · Systems & Product Engineer
 
-Designing local-first AI infrastructure, deterministic evaluation harnesses, and craft-driven software.
-
-<sub>专注本地优先的 AI 工程基础设施、多模型评测与安全基准，以及独立产品开发。</sub>
+专注本地优先的 AI 工程基础设施、多模型评测与安全基准，以及重质感的独立软件产品。  
+<sub>Designing local-first AI infrastructure, deterministic evaluation harnesses, and craft-driven consumer software.</sub>
 
 `Python` · `TypeScript` · `Go` · `Dart / Flutter` · `Next.js` · `SQLite` · `PostgreSQL`
 
-[mine.hyfnoir.click](https://mine.hyfnoir.click) · [stella.hyfnoir.click](https://stella.hyfnoir.click) · [hi@hyfnoir.click](mailto:hi@hyfnoir.click)
+[个人院落 · mine.hyfnoir.click](https://mine.hyfnoir.click) · [星谕塔罗 · stella.hyfnoir.click](https://stella.hyfnoir.click) · [hi@hyfnoir.click](mailto:hi@hyfnoir.click)
 
 ---
 
-## Featured Architecture
+## 核心架构 · Featured Architecture
 
 ### [Sovereign AI Kernel](https://github.com/Piloting06/sovereign-ai-kernel) &nbsp; `Python stdlib` `IR Compiler` `ADR` `Stdio MCP`
 
-A zero-dependency personal AI control plane that decouples canonical rules, memory routing, tiered skills, and immutable architectural decisions from individual AI clients. Compiles one Git-backed source into Antigravity, Claude Code, Codex, Cursor, ZCode, and self-contained web bundles—enforcing three-zone read-only write isolation, `O(1)` deterministic context assembly, and Mark-Quarantine-Sweep garbage collection.
+一套零第三方依赖的个人主权 AI 控制面，将规范规则、记忆路由、分层技能与不可变 ADR 从单个 AI 客户端中彻底解耦。单一 Git 真源自动编译适配 Antigravity、Claude Code、Codex、Cursor、ZCode 及网页便携包，内建三区只读写隔离、`O(1)` 确定性上下文装配与 90 天冷墓园垃圾回收。
+
+<sub>A zero-dependency personal AI control plane decoupling canonical rules, memory routing, tiered skills, and frozen ADRs from individual AI clients—compiling one Git source into multi-client adapters with three-zone read-only write isolation, O(1) context assembly, and Mark-Quarantine-Sweep GC.</sub>
 
 <a href="https://github.com/Piloting06/sovereign-ai-kernel">
-  <img src="https://raw.githubusercontent.com/Piloting06/sovereign-ai-kernel/main/assets/architecture.svg?v=2" width="100%" alt="Sovereign AI Kernel Five-Layer Architecture" />
+  <img src="https://raw.githubusercontent.com/Piloting06/sovereign-ai-kernel/main/assets/architecture.svg?v=2" width="100%" alt="Sovereign AI Kernel 五层正交架构 / Five-Layer Architecture" />
 </a>
 
 ---
 
-## Selected Work
+## 精选项目 · Selected Work
 
-### AI Systems & Agent Infrastructure
+### AI 基础设施与智能体系统 · AI Systems & Agent Infrastructure
 
-| Project | Stack | Architecture & Guarantees |
+| 项目 / Project | 技术栈 | 核心机制与架构保障 / Architecture & Guarantees |
 | --- | --- | --- |
-| **[Sovereign AI Kernel](https://github.com/Piloting06/sovereign-ai-kernel)** | `Python` `MCP` | Single-source multi-client config compiler, 7-rule zero-token gatekeeper, frozen ADR verification, 90-day quarantine GC, and optional stdio MCP. |
-| **[Agent Orchestrator](https://github.com/Piloting06/agent-orchestrator)** | `Python` | Stdlib-only multi-agent delegation workflow for Codex with bounded roles, auditable handoffs, and verifiable completion gates. |
-| **[Codex × Claude Review](https://github.com/Piloting06/codex-claude-review)** | `Python` | Adversarial dual-model code review: Codex drives execution while read-only Claude Code audits sanitized diffs under hard scope and budget bounds. |
-| **[Digital Human Video Coach](https://github.com/Piloting06/digital-human-video-coach)** | `Python` | Environment-aware, resumable workflow skill for automated digital-human video pipelines with step-level completion evidence. |
+| **[Sovereign AI Kernel](https://github.com/Piloting06/sovereign-ai-kernel)** | `Python` `MCP` | 单源多端编译内核、7 项零 Token 硬门禁、冻结 ADR 校验、90 天冷墓园 GC 与可选 stdio MCP。<br><sub>Single-source multi-client compiler, 7-rule zero-token gatekeeper, frozen ADR verification, and deterministic GC.</sub> |
+| **[Agent Orchestrator](https://github.com/Piloting06/agent-orchestrator)** | `Python` | 面向 Codex 的零依赖多 Agent 编排工作流，支持角色边界、可审计交接与完成门禁。<br><sub>Stdlib-only multi-agent delegation workflow with bounded roles, auditable handoffs, and completion gates.</sub> |
+| **[Codex × Claude Review](https://github.com/Piloting06/codex-claude-review)** | `Python` | 双模型对抗代码审查：Codex 主驾执行，Claude Code 只读挑刺，文件范围与预算硬隔离。<br><sub>Adversarial dual-model code review pairing Codex execution with read-only, scope-bounded Claude auditing.</sub> |
+| **[Digital Human Video Coach](https://github.com/Piloting06/digital-human-video-coach)** | `Python` | 环境自检、可断点续跑的数字人视频生产工作流 Skill，每阶段留存可验证交付证据。<br><sub>Environment-aware, resumable workflow skill for automated digital-human video pipelines with step-level verification.</sub> |
 
-### Evaluation, Red-Teaming & Local Engines
+### 评测、红队安全与本地引擎 · Evaluation, Security & Local Engines
 
-| Project | Stack | Architecture & Guarantees |
+| 项目 / Project | 技术栈 | 核心机制与架构保障 / Architecture & Guarantees |
 | --- | --- | --- |
-| **[YuHeng Eval](https://github.com/Piloting06/yuheng-eval)** | `TypeScript` `React` `SQLite` | Local-first LLM evaluation workbench: static prompt diagnostics, version diffs, paired t-tests, Bootstrap LMSYS Elo, judge agreement, and red-team suites. |
-| **[LLM RedTeam Bench](https://github.com/Piloting06/llm-redteam-bench)** | `Python` | Zero-dependency OWASP LLM Top 10 offline adversarial benchmark: 24 attack vectors, Shannon entropy, Elo confidence intervals, and 3D Pareto frontiers. |
-| **[ChatViz](https://github.com/Piloting06/chatviz)** | `Python` `HTML` | Air-gapped conversation analytics engine with AST-enforced zero-network guarantees, editorial themes, and single-file offline interactive output. |
+| **[YuHeng Eval · 语衡评测](https://github.com/Piloting06/yuheng-eval)** | `TypeScript` `React` `SQLite` | 本地多模型评测工作台：提示词静态诊断、版本 Diff、配对 t 检验、Bootstrap LMSYS Elo、裁判一致性与红队压测。<br><sub>Local-first LLM evaluation workbench with prompt diagnostics, paired t-tests, Bootstrap Elo, judge agreement, and red-team suites.</sub> |
+| **[LLM RedTeam Bench](https://github.com/Piloting06/llm-redteam-bench)** | `Python` | 对标 OWASP LLM Top 10 的零依赖离线红队基准：24 种独立对抗向量、信息熵、Elo 置信半宽与三维帕累托前沿。<br><sub>Zero-dependency OWASP LLM Top 10 offline adversarial benchmark across 24 attack vectors and 3D quality-safety-latency Pareto frontiers.</sub> |
+| **[ChatViz](https://github.com/Piloting06/chatviz)** | `Python` `HTML` | 零联网本地聊天纪念日可视化引擎：AST 静态单测守死全包无网络调用，支持编辑部配色与单文件离线交互 HTML。<br><sub>Air-gapped conversation analytics engine with AST-enforced zero-network guarantees, editorial themes, and offline HTML output.</sub> |
 
-### Consumer Products & Adapters
+### 独立产品与适配器 · Consumer Products & Adapters
 
-| Project | Stack | Architecture & Guarantees |
+| 项目 / Project | 技术栈 | 核心机制与架构保障 / Architecture & Guarantees |
 | --- | --- | --- |
-| **[拾晴日记 · ShiQing](https://github.com/Piloting06/shi_qing_ri_ji)** | `Flutter` `Node.js` `SQLite` | Local-first weather & mood journal featuring custom ink-wash shaders, 24 solar-term palettes, and real-time weather binding. ([Overview](https://mine.hyfnoir.click/zh/works/shiqing)) |
-| **[Dafeiyu QQ](https://github.com/Piloting06/dafeiyu-qq)** | `TypeScript` `Node.js` | Strict TypeScript QQ Bot adapter with bounded queues, quiet-hour scheduling, and hard isolation between chat surfaces and privileged actions. |
+| **[拾晴日记 · ShiQing](https://github.com/Piloting06/shi_qing_ri_ji)** | `Flutter` `Node.js` `SQLite` | 本地优先的「天气 × 心情」手账 App：自绘宣纸与 24 节气水墨天色着色器，心情自动绑定实时天况（[产品详情](https://mine.hyfnoir.click/zh/works/shiqing)）。<br><sub>Local-first weather & mood journal in Flutter with custom ink-wash shaders, 24 solar-term palettes, and Node.js/SQLite sync.</sub> |
+| **[大肥鱼 · Dafeiyu QQ](https://github.com/Piloting06/dafeiyu-qq)** | `TypeScript` `Node.js` | 严格 TypeScript QQ 官方群机器人适配器：有界队列、静默时段，以及聊天层与特权业务动作的硬隔离。<br><sub>Strict TypeScript QQ Bot adapter with bounded queues, quiet-hour scheduling, and hard isolation between chat and privileged actions.</sub> |
 
 <br/>
 
 <a href="https://github.com/Piloting06/shi_qing_ri_ji">
-  <img src="assets/cards-strip.jpg" width="100%" alt="ShiQing — Weather & Mood Journal Cards" />
+  <img src="assets/cards-strip.jpg" width="100%" alt="拾晴日记 · 水墨天气心情卡片 / ShiQing Cards" />
 </a>
-<p align="right"><sub>拾晴日记 · ShiQing — Custom Ink-Wash Weather & Mood Cards</sub></p>
+<p align="right"><sub>拾晴日记 · ShiQing — 自绘水墨天色与心情卡片 / Custom Ink-Wash Weather & Mood Cards</sub></p>
